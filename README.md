@@ -1,3 +1,13 @@
+> 🇧🇷 **Em português (Exos Marketing)**
+>
+> Junta as cotas grátis de dezenas de provedores de IA (Google, Groq, Mistral, Cerebras, OpenRouter e outros) num endereço só, com troca automática de modelo quando um bate o limite. Licença MIT, criado por Tashfeen Ahmed. Este é um fork mantido pela Exos Marketing; o original está em [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi).
+>
+> **Importante:** no Claude Code, quem responde passam a ser esses modelos grátis, **não o Claude**. Você precisa criar as chaves grátis em cada provedor. É pensado para uso pessoal e experimentação.
+>
+> **Como ligar no Claude Code:** instale e rode o servidor (seção "Quick start" abaixo), cadastre suas chaves no painel e rode `npx freellmapi setup-claude --url http://localhost:3001 --api-key <sua-chave-unificada>`.
+
+---
+
 <div align="center">
 
 # FreeLLMAPI
